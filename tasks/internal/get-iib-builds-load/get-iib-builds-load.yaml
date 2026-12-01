@@ -39,7 +39,7 @@ spec:
       runAsUser: 1001
   steps:
     - name: get-iib-builds-load
-      image: quay.io/konflux-ci/release-service-utils@sha256:f14b718756c7ebfc6a9686ad4fd66b9f8e536aac39b32741e4d1f98c10599980
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:bc4b18a940532c1eae7d987159e92866a3c494cb89da163c96ae21bf624c04a5
       computeResources:
         limits:
           memory: 128Mi
